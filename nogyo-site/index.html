@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<title>農業補助金さがし</title>
+<meta name="claude:search" content="農業者向けの補助金・交付金を探す日本語サイト。国の制度に加え、北海道と北見市の制度を収録。地域、個人、法人、就農予定者、集落・団体の区分や認定の有無、目的、受付状況で絞り込み、金額、期限、応募方法、対象条件、採択のポイントを読み、制度ごとの必要書類をチェックリストで管理する。併用の可否、確認日、年間予定も見られ、保存した制度は相談メモとしてコピーや印刷用ファイルにできる。白を基調にした、探す、保存、年間予定、準備の4画面に分かれ、制度は分類、一覧、詳細の順にたどる。農業補助金ナビ、助成金検索、補助金一覧。">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root,:root[data-theme]{color-scheme:light}
+:root{--bg:#fff;--ink:#1b2a21;--sub:#56655c;--line:#dde4dd;--soft:#f6f9f4;--link:#12603f;--hot:#c23a1c;--sun:#ffd34d;
+--sky1:#fff;--sky2:#fff;--m1:#e3efe6;--m2:#c9e0cf;--f1:#cfe59a;--f2:#a9cf6b;--wt:#e4f3f5}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Zen Kaku Gothic New","Hiragino Sans","Yu Gothic",Meiryo,sans-serif;overflow-x:clip;min-height:100vh;display:flex;flex-direction:column}
+.w{width:100%;max-width:1120px;margin-inline:auto;padding-inline:max(16px,3vw)}
+h1,h2,h3,h4,p,ul,ol{margin:0}h1,h2,h3{line-height:1.3;text-wrap:balance;word-break:auto-phrase}
+a{color:var(--link);text-underline-offset:3px}:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+h2{font-size:26px;font-weight:900;outline:0}h3{font-size:17px;font-weight:700}h4{font-size:16px;font-weight:900;margin-bottom:6px}
+button,.btn{font:700 15px/1.3 inherit;font-family:inherit;min-height:44px;padding:0 16px;border-radius:6px;border:1.5px solid var(--line);background:none;color:var(--ink);cursor:pointer}
+select,input[type=search],textarea{border-color:#8a988f!important;width:100%;height:44px;font:16px/1.5 inherit;font-family:inherit;padding:0 10px;border:1.5px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
+textarea{height:auto;padding:10px}label.t{display:block;font-weight:700;font-size:14px;margin-bottom:4px}
+.top{background:#fff;border-bottom:1.5px solid var(--line);position:sticky;top:0;z-index:5}
+.top .w{display:flex;align-items:center;gap:0 24px;flex-wrap:wrap}
+.top b{font-weight:900;font-size:18px;margin-right:auto;padding:10px 0}.top nav{display:flex;gap:4px}
+.top a{color:var(--ink);text-decoration:none;font-weight:700;padding:12px 14px;border-bottom:4px solid transparent}
+.top a[aria-current]{border-color:var(--link);color:var(--link)}.top :focus-visible{outline-offset:-4px}
+.hero{position:relative;background:var(--sky2);overflow:hidden}.hero svg{position:absolute;inset:0;width:100%;height:100%}
+.hero .w{position:relative;padding-block:22px 96px}h1{font-size:clamp(25px,3.6vw,36px);font-weight:900}
+main{flex:1;padding-bottom:40px}.v{padding-top:26px}
+.fl{border-bottom:1.5px solid var(--line);padding-block:16px}.row{display:grid;grid-template-columns:1fr 1fr 1.4fr;gap:12px}
+.fl details{margin-top:8px}.fl summary{cursor:pointer;font-weight:700;font-size:15px;padding:8px 0;width:fit-content}.fl .r2{grid-template-columns:1fr 1fr auto;align-items:end}
+.two{display:grid;grid-template-columns:220px minmax(0,1fr);gap:32px;padding-top:24px}
+#cats{display:flex;flex-direction:column;gap:2px}#cats button{display:flex;justify-content:space-between;align-items:center;gap:6px;border:0;text-align:left;padding:0 12px}
+#cats button:hover{background:var(--soft)}#cats [aria-pressed=true]{background:var(--sun)!important;color:#1d2a10}#cats span{font-weight:500;font-size:14px}
+.lh{display:flex;align-items:baseline;gap:10px;margin-bottom:10px}.lh h2{font-size:22px}
+.it{display:grid;grid-template-columns:minmax(0,1fr) 170px 150px 12px;gap:2px 18px;align-items:center;padding:13px 4px;border-top:1.5px solid var(--line);color:var(--ink);text-decoration:none}
+.it:last-of-type{border-bottom:1.5px solid var(--line)}.it:hover h3{text-decoration:underline;text-underline-offset:4px}
+.it::after,summary.arr::after{content:"";width:9px;height:9px;border:solid var(--sub);border-width:2px 2px 0 0;transform:rotate(45deg)}
+.it small{display:block;font-size:14px;color:var(--sub);line-height:1.45}.it .a{font-weight:900}.it .t{font-size:14px;font-weight:700}.it .on,.hotx{color:var(--hot);font-weight:900}
+.mk{display:inline-block;margin-left:6px;padding:0 7px;border-radius:4px;background:var(--sun);color:#1d2a10;font-size:13px;font-weight:700}
+.none{padding:20px 0;color:var(--sub);max-width:46em}
+.crumb{font-size:15px;font-weight:700;margin-bottom:12px;display:inline-block;padding:6px 0}
+.dh{display:flex;gap:16px;justify-content:space-between;align-items:flex-start}.dh button{flex:none;min-width:92px}.dh p{margin-top:4px}
+button[aria-pressed=true].sv,#dl{background:var(--sun);border-color:var(--sun);color:#1d2a10}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:var(--soft);border-radius:8px;margin:18px 0;padding:16px 20px;gap:12px 24px}.facts small{display:block;font-size:14px;color:var(--sub);line-height:1.5}.facts b{font-size:19px;font-weight:900;line-height:1.35;display:block}
+.tabs{display:flex;border-bottom:1.5px solid var(--line);gap:4px}.tabs button{border:0;border-radius:0;border-bottom:4px solid transparent;margin-bottom:-1.5px}.tabs [aria-pressed=true]{border-color:var(--link);color:var(--link)}
+.pane{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 40px;padding:20px 0}.pane ul,.pane ol,.one ul{padding-left:1.3em}.pane li{margin-bottom:4px}.full{grid-column:1/-1}
+.warn::before{content:"注意 ";font-weight:900;color:var(--hot)}
+.docs{columns:2;column-gap:40px}.docs label{display:flex;gap:10px;align-items:flex-start;padding:6px 0;cursor:pointer;break-inside:avoid}.docs input{flex:none;width:20px;height:20px;margin:3px 0 0;accent-color:var(--hot)}.docs input:checked+span{color:var(--sub);text-decoration:line-through}
+.cnt{font-weight:500;font-size:14px;color:var(--sub);margin-left:6px}.nt{font-size:14px;color:var(--sub);margin-bottom:4px}
+.chk{border-top:1.5px solid var(--line);padding-top:12px;font-size:15px;display:flex;flex-wrap:wrap;gap:6px 20px;align-items:center}
+.tag{display:inline-block;flex:none;border-radius:4px;padding:0 8px;margin-right:8px;font-size:13px;font-weight:700;border:1.5px solid currentColor;white-space:nowrap}.tag.no,.tag.f{background:var(--hot);border-color:var(--hot);color:#fff}.tag.part{background:var(--sun);border-color:var(--sun);color:#1d2a10}
+ul.x{list-style:none;padding:0!important}.x li{margin-bottom:10px!important}
+#months{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin:16px 0 22px}#months button{min-height:58px;padding:4px}#months small{display:block;font-weight:500;font-size:13px;color:var(--sub)}#months [aria-pressed=true]{background:var(--sun);border-color:var(--sun);color:#1d2a10}#months [aria-pressed=true] small{color:#1d2a10}
+#nl2{list-style:none;padding:0;margin-top:12px}#nl2 li{border-top:1.5px solid var(--line);padding:12px 0}#nl2 small{display:block;color:var(--sub);font-size:14px}.chg{background:var(--soft);border-left:0;border-radius:8px;padding:14px 20px;margin-bottom:18px}.chg ul{padding-left:1.3em}#ev{list-style:none;padding:0;margin-top:10px}#ev li{display:flex;gap:4px;align-items:flex-start;border-top:1.5px solid var(--line);padding:12px 0}#ev .tag{margin-top:3px}
+#mt{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0}.clash{background:var(--soft);border-radius:8px;padding:16px 20px;margin-top:16px}.clash h3{margin-bottom:8px}
+.ac,.one{border-top:1.5px solid var(--line)}.ac:last-of-type,.one:last-of-type{border-bottom:1.5px solid var(--line)}.ac summary,.one summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:13px 6px}summary::-webkit-details-marker{display:none}
+.ac summary::after,.one summary::after{content:"";flex:none;width:9px;height:9px;border:solid var(--sub);border-width:0 2px 2px 0;transform:rotate(45deg)}details[open]>summary::after{transform:rotate(225deg)}
+.ac>div,.one>div{padding:0 6px 16px;max-width:52em}.ac p{margin-bottom:8px}.one h4{margin:12px 0 2px}.one .bx{list-style:none;padding:0}.src{font-size:14px;color:var(--sub);overflow-wrap:anywhere;margin:6px 0 10px}
+.sec{margin:26px 0 8px;font-size:19px;font-weight:900}#list{margin-top:18px}
+footer{border-top:1.5px solid var(--line);color:var(--sub);padding-block:14px;font-size:14px}
+@media(max-width:820px){.it{grid-template-columns:minmax(0,1fr) auto 12px;gap:2px 12px}.it>div{grid-column:1/3}.it::after{grid-column:3;grid-row:1/3}.it .a small,.it .d{display:none}.it .a{grid-column:2;grid-row:2;font-size:15px}.it .t{grid-column:1;grid-row:2}
+.two{grid-template-columns:minmax(0,1fr);gap:18px;padding-top:16px}#cats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}#cats button{border:1.5px solid var(--line);padding:0 8px;font-size:14px}#cats span{font-size:13px}}
+@media(max-width:600px){.top b{width:100%;padding:8px 0 0;font-size:16px}.top nav{width:100%}.top a{flex:1;text-align:center;padding:8px 2px;font-size:15px}.hero .w{padding-block:14px 64px}.row{grid-template-columns:1fr 1fr;gap:10px}.row .q{grid-column:1/-1}.fl .r2{grid-template-columns:1fr 1fr}.fl .r2 button{grid-column:1/-1}
+h2{font-size:22px}.facts{grid-template-columns:minmax(0,1fr);padding:14px 16px;gap:10px}.pane{grid-template-columns:minmax(0,1fr)}.docs{columns:1}.tabs button{flex:1;padding:0 4px;font-size:14px}#months{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}}
+</style></head><body>
+<header class="top"><div class="w"><b>農業補助金さがし</b><nav aria-label="メニュー"><a href="#find">探す</a><a href="#memo">保存<span id="sc"></span></a><a href="#year">年間予定</a><a href="#news" id="nn" hidden>新着</a><a href="#prep">準備</a></nav></div></header>
+<main>
+<div id="v-find">
+<div class="hero"><svg viewBox="0 0 1200 480" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--sky1)"/><stop offset=".75" stop-color="var(--sky2)"/></linearGradient></defs>
+<rect width="1200" height="480" fill="url(#s)"/><circle cx="985" cy="130" r="52" fill="var(--sun)"/>
+<path d="M0 330Q150 235 300 300T560 270Q700 190 850 285T1200 250V480H0Z" fill="var(--m1)"/>
+<path d="M0 360Q200 300 420 345T800 330T1200 325V480H0Z" fill="var(--m2)"/>
+<path d="M0 372H1200V480H0Z" fill="var(--f1)"/>
+<path d="M0 480L250 372H480L330 480ZM720 480L640 372H830L1010 480Z" fill="var(--wt)"/>
+<path d="M330 480L480 372H640L720 480ZM1010 480L830 372H1200V480Z" fill="var(--f2)"/>
+<g stroke="var(--f1)" stroke-width="4"><path d="M390 480L510 372M455 480L545 372M525 480L578 372M595 480L608 372M660 480L628 372M1090 480L880 372M1170 480L940 372M1200 450L1010 372M1200 412L1090 372"/></g>
+<g stroke="var(--m2)" stroke-width="5" stroke-dasharray="3 11"><path d="M60 480L290 372M125 480L335 372M190 480L380 372M260 480L430 372M790 480L680 372M860 480L725 372M935 480L775 372"/></g>
+<g><path d="M880 366v-34l34-22 34 22v34Z" fill="#f6efdc"/><path d="M870 334l44-31 44 31-6 8-38-26-38 26Z" fill="#a8402a"/><path d="M906 366v-22h16v22Z" fill="#5b4632"/></g>
+</svg><div class="w"><h1>自分の経営で使える農業補助金を探す</h1></div></div>
+<div class="fl"><div class="w"><div class="row">
+<div><label class="t" for="area">地域</label><select id="area"><option value="k">北海道 北見市</option><option value="h">北海道のほかの市町村</option><option value="">北海道以外</option></select></div>
+<div><label class="t" for="who">立場</label><select id="who"><option value="">すべて</option></select></div>
+<div class="q"><label class="t" for="q">キーワード</label><input id="q" type="search" placeholder="例：ハウス、有機、雇用"></div></div>
+<details id="more"><summary>詳しい条件<span id="mc"></span></summary><div class="row r2">
+<div><label class="t" for="cert">認定の有無</label><select id="cert"><option value="">指定なし</option><option value="n">認定農業者</option><option value="s">認定新規就農者</option><option value="x">どちらも受けていない</option></select></div>
+<div><label class="t" for="stat">受付状況</label><select id="stat"><option value="">すべて</option><option value="on">締切前</option><option value="loc">市町村などに確認</option><option value="off">受付終了（次回待ち）</option></select></div>
+<button id="reset" type="button">地域以外の条件を外す</button></div></details></div></div>
+<div class="w two"><div id="cats" role="group" aria-label="分類"></div><div><div class="lh"><h2 id="lt"></h2><span id="count" aria-live="polite"></span></div><div id="out"></div></div></div>
+</div>
+<div id="v-plan" class="v w" hidden></div>
+<div id="v-memo" class="v w" hidden><h2 tabindex="-1">保存した制度と相談メモ</h2>
+<div id="mt"><button type="button" id="dl" hidden>印刷用ファイルを保存</button><button type="button" id="cp">文章をコピー</button><p id="msg" role="status"></p></div>
+<label class="t" id="nl" for="note">自分のメモ（作付け、面積、導入したい機械など）</label><textarea id="note" rows="2"></textarea><div id="sheet"></div></div>
+<div id="v-year" class="v w" hidden><h2 tabindex="-1">これから1年の予定</h2><p>月を選ぶと予定が出ます。「探す」で選んだ地域と立場に合わせています。</p>
+<div id="months" role="group" aria-label="月"></div><h3 id="em" class="sec" aria-live="polite"></h3><ul id="ev"></ul>
+<p class="nt" style="margin-top:14px">「確定」は発表済みの日付、「前回」は直近の実績、「目安」は国や市が案内している時期です。前回と同じ日程になるとは限りません。就農準備資金、経営開始資金、経営発展支援事業、北見市と北海道農業公社の制度は、決まった募集時期の記載がないため、早めに窓口へ相談してください。</p></div>
+<div id="v-news" class="v w" hidden><h2 tabindex="-1">農林水産省の募集中の公募</h2><p>公募一覧から自動で取り込んでいます。団体や企業向けの募集も多く含みます。条件は整理していないため、公式ページで確認してください。</p><p class="nt" id="nd"></p><ul id="nl2"></ul></div>
+<div id="v-prep" class="v w" hidden><h2 tabindex="-1">申請前の準備</h2>
+<p class="sec">どの制度でも役立つ準備</p><details class="ac"><summary><h3>地域計画の「目標地図」に載る</h3></summary><div><p>機械導入や新規就農の支援の多くで条件になります。市町村の農政担当か農業委員会に、自分が位置付けられているか確認します。</p></div></details><details class="ac"><summary><h3>認定を受ける</h3></summary><div><p>認定農業者は農業経営改善計画、認定新規就農者は青年等就農計画を作り、市町村などに申請します。</p></div></details><details class="ac"><summary><h3>融資の相談を始める</h3></summary><div><p>農地利用効率化等支援事業や経営発展支援事業は、自己負担分などの融資を受けることが要件です。</p></div></details><details class="ac"><summary><h3>GビズIDを取る</h3></summary><div><p>持続化補助金などの電子申請に必要です。取得に数週間かかることがあります。</p></div></details><details class="ac"><summary><h3>申告書類をそろえる</h3></summary><div><p>直近の確定申告書の控え、青色申告決算書か収支内訳書を保管します。e-Taxの場合は受信通知も保存します。税務署が受け付けたことを示せないと、使えない制度があります。</p></div></details><details class="ac"><summary><h3>見積もりを取り、契約は待つ</h3></summary><div><p>機械や施設は複数の業者から見積もりを取ります。多くの制度では、交付決定より前に契約・発注したものは対象になりません。</p></div></details>
+<p class="sec">間違えやすい制度</p><details class="ac"><summary><h3>省力化投資補助金（カタログ注文型）</h3></summary><div><p>随時受付中ですが、取り組む事業が1次産業（農業・林業・漁業）の場合は対象外と、2026年3月掲載の公募要領に明記されています。12月3日に制度改定があったため、最新版も確認してください。</p><a href="https://shoryokuka.smrj.go.jp/">公式サイト</a></div></details><details class="ac"><summary><h3>持続化補助金で農機は買えない</h3></summary><div><p>農作物の生産自体の経費は対象外です。加工や料理提供などの経費が対象で、農事組合法人と、系統出荷の収入だけの個人農業者は申請できません。</p></div></details><details class="ac"><summary><h3>単なる機械の更新は不可</h3></summary><div><p>農地利用効率化等支援事業では、古い機械の買い替えだけの申請や、運搬用トラック・パソコンなどの汎用品は対象になりません。</p></div></details>
+<p class="sec">窓口とこの情報について</p><div id="kt"><details class="ac"><summary><h3>北見市での相談先</h3></summary><div><p><b>農林水産部 農政課 農政係</b>　北見市大通西3丁目1番地1 本庁舎5階　電話 0157-25-1142</p>
+<p>農協の組合員が機械導入の国の事業に申し込むときは、市ではなく所属する農協へ連絡します。</p>
+<p>市は令和8年度も国の交付金を使った農業振興の単独補助事業を行っていますが、公開ページに内容の記載がありません。使えるものがないか、相談のときに尋ねてください。</p></div></details></div><details class="ac"><summary><h3>この情報について</h3></summary><div><p>2026年12月26日に、農林水産省・中小機構などの公開資料を確認して作成しました。制度の説明は自動では書き換わりません。GitHub版では、公式ページの変更と新しい公募を毎日自動で確認します。リンク先のPDFの中だけが変わった場合は検出できません。都道府県・市町村の独自制度は、北海道と北見市のものだけを載せています。</p>
+<p>対象になるかどうかの最終判断は、各制度の要綱・公募要領と窓口で確認してください。新しい公募は<a href="https://www.maff.go.jp/j/supply/hozyo/index.html">農林水産省の公募一覧</a>、制度全体は<a href="https://www.gyakubiki.maff.go.jp/appmaff/input">逆引き事典</a>で探せます。</p><p>書類のチェック、保存した制度、メモは、お使いのブラウザにだけ保存されます。各制度の確認日から30日を過ぎるか締切を過ぎると、「要再確認」と表示します。</p></div></details></div>
+</main>
+<footer><div class="w">2026年12月26日時点の情報です。申請前に公式の要綱と窓口で確認してください。<a href="#prep">この情報について</a><span id="au"></span></div></footer>
+<script>
+{
+const WHO={sole:'個人事業主',corp:'法人',pre:'これから就農',group:'集落・団体'};
+const USE={start:'就農・経営開始',mach:'機械・施設',hire:'雇用・人材',crop:'作物・収入の安定',land:'農地・地域の維持',eco:'環境・有機',sell:'販売・IT化',dis:'災害復旧'};
+const M='https://www.maff.go.jp/j/';
+const city='市町村ごとに決まります';
+// ar0:実施する地域(k=北見市 h=北海道 x=北海道以外のみ 省略=国) / kt:北見市での手続き / hk:北海道での金額
+const KT='申請窓口は北見市 農政課 農政係（0157-25-1142）です。';
+const K0='https://www.city.kitami.lg.jp/administration/work/detail.php?content=',KO='https://www.adhokkaido.or.jp/ninaite/start/organization/support.html';
+const KW='市のページに年度の記載がないため、今年度の予算と受付時期を農政課（0157-25-1142）に確認してください。';
+// who:対象の立場 / cert:必要な認定(空=必須でない) / end:締切(日本時間) / loc:市町村等で確認 / off:終了済み
+const D=[
+{n:'新規参入就農支援事業',ar0:'k',s:'市内で新しく農業を始めた人に、経営開始から毎月補助',who:['pre','sole'],cert:'s',use:['start'],loc:'北見市 農政課に確認',am:'月62,500円',ar:'最長24か月（合計で最大150万円）',
+el:['市内に住み、青年等就農計画の認定を受けている','おおむね2年間の研修を終え、市内で農地を確保して就農した','就農時の年齢が20歳以上46歳未満'],
+se:['3つの条件をすべて満たすこと','親族から農地と経営を譲り受けた人は対象外'],
+ho:['就農の計画段階で農政課へ相談する','青年等就農計画の認定を受ける','必要書類を確認して申請する'],wa:KW,u:K0+'10131'},
+{n:'経営開始農地・農業施設借上支援事業',ar0:'k',s:'新規参入者が借りた農地、農業機械・施設の借上料を補助',who:['pre','sole'],cert:'s',use:['start','mach','land'],loc:'北見市 農政課に確認',am:'各 年20万円まで',ar:'借上料の1/2。農地と機械・施設それぞれ、最長5年',
+el:['市内に住み、青年等就農計画の認定を受けている','おおむね2年間の研修を終え、市内で農地を確保して就農した','就農時の年齢が20歳以上46歳未満'],
+se:['経営開始に伴って借りたものであること','親族から農地と経営を譲り受けた人は対象外'],
+ho:['借りる前に農政課へ相談する','賃貸借の契約書など、必要書類を確認して申請する'],wa:KW,u:K0+'10131'},
+{n:'大型免許等取得費助成事業',ar0:'k',s:'大型、大型特殊、けん引免許の取得費を補助。後継者も対象',who:['pre','sole'],cert:'',use:['start','hire'],loc:'北見市 農政課に確認',am:'最大2万円',ar:'取得経費の1/2以内、1人1回',
+el:['就農時の年齢が18歳以上50歳未満','今年度か前年度に就農した','青年等就農計画の認定を受けて市内で就農した人、認定農業者の後継者として市内に住み農業に従事する人、これらに準じる人'],
+se:['就農した年度とその翌年度に限られるため、免許の取得時期に注意'],ho:['免許を取る前に農政課へ相談する','費用のわかる書類を用意して申請する'],wa:KW,u:K0+'10131'},
+{n:'農業研修生受入推進事業',ar0:'k',s:'市内で短期の農業研修を受ける人の生活費を補助',who:['pre'],cert:'',use:['start','hire'],loc:'北見市 農政課に確認',am:'日額2,500円',ar:'月62,500円まで',
+el:['原則1か月以上3か月以内の短期研修ができる独身の人','学生と、おおむね45歳以上の人は対象外'],se:['農業・農村に関心を持っていること'],ho:['農政課へ研修の希望を伝え、受け入れについて相談する'],wa:KW,u:K0+'10131'},
+{n:'地域産業競争力強化支援補助金（販路拡大事業）',ar0:'k',s:'自社の製品の商談会出展、ウェブページ、チラシ、広告の費用を補助',who:['sole','corp'],cert:'',use:['sell'],loc:'予算に達し次第終了',am:'最大20万円',ar:'補助率 1/2以内',
+el:['市内に本社のある中小企業、または市内で事業を営む個人事業主','市税の滞納がない','令和8年4月1日以降に着手し、令和9年3月31日までに終わる事業','農業者としての申請可否は、窓口で事前に確認'],
+se:['自社で開発した製品・技術・サービスの販路拡大が目的であること','商談会の旅費は対象外'],
+ho:['商工業振興課へ予算の残りを確認する','交付申請書、事業計画書、予算書、納税の証明などを提出する'],wa:'年度末まで残りわずかです。問い合わせ：商工業振興課 産学官連携担当 0157-25-1148',u:K0+'10390'},
+{n:'就農研修者家賃助成事業・研修中の保険料助成',ar0:'h',s:'就農を目指して研修する人の家賃と、傷害保険などの掛金を助成',who:['pre'],cert:'',use:['start'],loc:'北海道農業公社に確認',am:'家賃 月1万円まで',ar:'家賃の1/2以内、最長3年。保険は掛金の一部',
+el:['1年以上の研修を行い、認定新規就農者になる見込みがある','家賃助成は、月1万円以上の借家などに住む人','保険の助成は、1か月以上1年未満の農業体験をする人も対象'],
+se:['家賃助成は、就農準備資金の受給者と地域おこし協力隊を除く'],ho:['研修先の市町村（地域担い手育成センター）へ相談する','北海道農業公社の担い手育成センターに申請方法を確認する'],wa:'受付期間は公開ページに記載がありません。研修が決まった時点で確認してください。',u:KO},
+{n:'就農研修者大型特殊免許取得支援事業',ar0:'h',s:'農業以外の分野から就農を目指す研修者の、大型特殊免許の取得費を助成',who:['pre'],cert:'',use:['start'],loc:'北海道農業公社に確認',am:'最大5万円',ar:'取得費用の1/2以内',
+el:['農外から新たに就農を目指し、先進農家などで研修中','認定新規就農者になる見込みがある','就農計画に基づく研修に必要な免許であること'],se:['予算の範囲内での助成'],ho:['免許を取る前に、研修先の市町村か北海道農業公社へ相談する'],wa:'北見市の免許助成は就農後の人、こちらは研修中の人が対象です。',u:KO},
+{n:'優良肉用牛貸付事業',ar0:'h',s:'肉用牛の繁殖経営で、優良な繁殖雌牛の導入を貸付と奨励金で支援',who:['pre','sole','corp'],cert:'',use:['start','mach'],loc:'所属する農協に確認',am:'1頭 4万円',ar:'改良の条件を満たすと5万円。貸付は6年以内',
+el:['肉用牛の改良意欲があり、継続して飼養する見込みがある','家畜排せつ物を適切に処理できる','黒毛和牛、褐色和牛、日本短角種の雌で、月齢と育種価の基準を満たす牛'],
+se:['道内外からの外部導入が優先される','維持・増頭や改良の意欲が強い農家が優先される'],ho:['農協へ相談する（貸付先は農協または市町村）','貸付期間の終了後に代金を納めて譲り受ける'],wa:'補助金だけの制度ではなく、牛の貸付です。毎年度1頭3,500円（税別）の管理料がかかります。問い合わせ：北海道農業公社 畜産部 011-241-5761',u:'https://www.adhokkaido.or.jp/torikumi/chikusan/cs03.html'},
+{n:'地域農業構造転換支援事業',kt:'前回の市の参加申込は6月19日、事業計画書は6月26日が締切でした。次の受付は農政課（0157-25-1142）、農協の組合員は所属する農協に確認してください。',s:'農地を引き受ける担い手の、農業用機械・施設の導入を大きな上限額で支援',who:['sole','corp','group'],cert:'ns',use:['mach'],loc:city,am:'個人 最大1,500万円',ar:'法人は最大3,000万円。補助率3/10以内',
+el:['地域計画に位置付けられた認定農業者、認定新規就農者、集落営農組織、市町村の所得目標を達成している農業者','地域計画の目標集積率が6割以上（都府県の中山間は5割以上）か、現状より10ポイント以上増える地域','整備内容ごとに事業費50万円以上、耐用年数がおおむね5〜20年'],
+se:['次の目標から1つを選ぶ：経営面積の3割か4ha以上の拡大、付加価値額の1割以上の拡大、労働生産性の3%以上の向上','要望が予算を上回ると、目標などの点数で配分','予算の半分は、経営面積の拡大を選んだ人に優先して配分'],
+ho:['市町村の要望調査に申し込む','事業計画書を提出する','交付決定の通知を受けてから契約・発注する'],wa:'契約済みの機械、同じ能力への更新、トラックやパソコンなどの汎用品は対象外です。リースの補助もあります。',u:M+'keiei/sien/R7_chiiki_nougyou/251223.html'},
+{n:'デジタル化・AI導入補助金（通常枠）',s:'会計や販売管理などのソフト導入費を補助',who:['sole','corp'],cert:'',use:['sell'],end:'2027-01-07T17:00',am:'最大450万円',ar:'補助率 1/2以内（条件により2/3以内）',
+el:['中小企業・小規模事業者等であること','登録されたITツールで、業務プロセスを1種類以上含むソフトを導入すること','農業者としての申請可否は、公募要領の「補助対象者」か事務局で事前に確認'],
+se:['1プロセス以上で5万円以上150万円未満、4プロセス以上で150万円以上450万円以下','補助率2/3は、令和8年度改定後の地域別最低賃金を下回る賃金の従業員が、所定の期間に3か月以上、全体の30%以上いた事業者が対象'],
+ho:['ITツールと導入支援事業者を選ぶ','事業者と一緒に電子申請する','交付決定の予定日は2027年2月17日'],wa:'締切直前は申請サイトが混み合います。今回が確定している最後の締切回で、以降は未発表です。',u:'https://it-shien.smrj.go.jp/applicant/subsidy/normal/'},
+{n:'令和8年熊本地震 産地緊急支援事業（第3回）',s:'被災産地の営農再開、集出荷施設の仮復旧などを支援',ar0:'x',who:['group'],cert:'',use:['dis'],end:'2027-01-08T17:00',must:1,am:'定額・1/2以内',ar:'支援内容ごとに単価と上限あり',
+el:['県、市町村、農業者が組織する団体など','受益農家が3戸以上','令和8年熊本地震で農作物等に甚大な被害を受けた地域'],
+se:['営農再開、集出荷施設の出荷回復など、取組ごとの成果目標を満たすこと','申請経費と実施主体の妥当性などが審査される','書類に不備があると審査対象外'],
+ho:['県の担当窓口に相談する','事業実施計画書と被災証明などをそろえる','九州農政局へ提出する'],wa:'個人の農業者は単独では応募できません。地域の団体や市町村を通じて相談してください。問い合わせ：九州農政局 生産振興課 096-211-9111',u:M+'supply/hozyo/nousan/261221_111_1.html'},
+{n:'麦類供給円滑化推進事業',s:'麦の余剰在庫の保管などにかかる経費を支援',who:['group','corp'],cert:'',use:['crop'],end:'2027-01-15T17:00',must:1,am:'公募要領で確認',ar:'小麦・大麦・はだか麦が対象',
+el:['麦の安定供給に取り組む産地や実需者','応募者の詳しい要件は公募要領で確認'],se:['応募書類（実施体制、実施能力、事業計画など）を確認して採択候補を決定'],
+ho:['応募様式とチェックシートを作成する','農林水産省 農産局 貿易業務課へ提出する'],wa:'個々の農家の生産費を補助する制度ではありません。問い合わせ：03-6744-9531',u:M+'supply/hozyo/nousan/261225_130-1.html'},
+{n:'就農準備資金',kt:'北海道での実施主体は北海道農業公社 就農研修課（011-271-2255）です。',s:'農業大学校や先進農家などで研修を受ける人の生活を支える資金',who:['pre'],cert:'',use:['start'],loc:'都道府県・市町村などに確認',am:'年165万円',ar:'月13.75万円、最長2年',
+el:['就農予定時に49歳以下','認められた研修機関等で、おおむね1年以上かつ年1,200時間以上の研修','常勤の雇用契約を結んでいない','原則、前年の世帯所得が600万円以下','研修中の傷害保険に加入'],
+se:['独立・自営就農、雇用就農、親元就農のいずれかを目指すこと','独立なら就農後5年以内に認定新規就農者か認定農業者になること','親元就農なら5年以内に経営を継承すること'],
+ho:['申請書を書く前に、研修先の都道府県・市町村などへ相談する','「農業をはじめる.JP」に研修計画等を登録する','研修計画（様式第1号）を提出する'],wa:'研修後1年以内に49歳以下で就農しない場合や、交付期間の1.5倍（最低2年）農業を続けない場合などは返還になります。',u:M+'new_farmer/n_syunou/roudou.html'},
+{n:'経営開始資金',kt:KT,s:'新しく農業経営を始めた人の、経営が安定するまでの資金',who:['pre','sole'],cert:'s',use:['start'],loc:city,am:'年165万円',ar:'月13.75万円、最長3年',
+el:['独立・自営就農時に49歳以下の認定新規就農者','原則、前年の世帯所得が600万円以下','目標地図に位置付けられる（見込みを含む）か、農地中間管理機構から農地を借りている'],
+se:['経営開始5年後までに農業で生計が成り立つ、実現可能な計画であること','親などから継承する場合は、新規参入者と同等の経営リスクを負うと市町村長に認められること'],
+ho:['市町村へ事前相談する','青年等就農計画を作り、認定を受ける','経営開始資金の追加資料（様式第2号）を提出する'],wa:'交付期間と同じ期間以上、同程度の営農を続けない場合などは返還になります。',u:M+'new_farmer/n_syunou/roudou.html'},
+{n:'経営発展支援事業',kt:KT,s:'新規就農者の機械・施設、家畜、果樹や茶の植え替えなどの初期投資を支援',who:['pre','sole','corp'],cert:'sn',use:['start','mach'],loc:city,am:'国費 最大500万円',ar:'国の補助上限1/2。特別枠は国費最大600万円',
+el:['通常枠：49歳以下の認定新規就農者で、令和7年度以降に独立・自営就農','特別枠：49歳以下の認定新規就農者か認定農業者で、令和5年度以降に経営開始した個人・法人','本人負担分について金融機関から融資を受けること','通常枠は目標地図への位置付け（見込みを含む）か、農地中間管理機構からの借り受け'],
+se:['取組計画の内容に応じて採択される','経営開始5年目までに生計が成り立つ計画であること','親元就農は5年以内に継承し、売上1割増など経営を発展させる計画であること','特別枠は青色申告が必要'],
+ho:['市町村へ相談する','青年等就農計画と申請追加資料を作る','市町村から都道府県、国の順に申請される'],wa:'経営開始資金も受ける場合、国費上限は250万円に下がります。特別枠は経営開始資金と併用できません。都道府県が支援することが前提です。',u:M+'new_farmer/n_syunou/hatten.html'},
+{n:'世代交代円滑化タイプ（世代交代・初期投資促進事業）',kt:KT,s:'親元就農を含む経営継承で、機械の修繕・移設や法人化、機械導入を支援',who:['pre','sole','corp'],cert:'sn',use:['start','mach'],loc:city,am:'国費 最大600万円',ar:'機械導入 国1/2、修繕・移譲など 国1/3',
+el:['49歳以下の認定新規就農者か認定農業者','令和5年度以降に農業経営を開始した個人・法人','将来像が明確な地域計画などに位置付けられる（見込みを含む）','青色申告を行い、金融機関から融資を受ける'],
+se:['経営資源の有効利用や円滑な移譲と、機械・施設の導入を一体で進める計画','経営を譲る人との共同申請もできる'],
+ho:['市町村へ相談する','経営を譲る人と計画を作る','専用の申請追加資料を市町村へ提出する'],wa:'令和7年度補正予算の事業です。残りの受付があるか、市町村に確認してください。経営開始資金や経営発展支援事業とは併用できません。',u:M+'new_farmer/n_syunou/hatten.html'},
+{n:'中山間地域等直接支払交付金',s:'傾斜地など条件の不利な農地で、耕作を続ける活動に面積払い',who:['group','sole','corp'],cert:'',use:['land'],loc:city,am:'田 21,000円/10a',ar:'急傾斜の場合。緩傾斜の田は8,000円、畑は3,500〜11,500円',
+el:['集落協定か個別協定に基づき、5年以上続けて耕作する農業者等','中山間地域等で、傾斜などの基準を満たす農振農用地区域内・地域計画区域内の農地'],
+se:['競争ではなく、協定と農地の基準を満たすかで決まる','基本の活動だけなら単価の8割、ネットワーク化活動計画も作れば10割','棚田、超急傾斜、スマート農業などの加算あり'],
+ho:['集落で話し合い、農地の管理方法を協定にまとめる','市町村へ協定を提出し、認定を受ける'],wa:'全国の申請額が予算を超えると減額されることがあります。',u:M+'nousin/tyusan/siharai_seido/index.html'},
+{n:'多面的機能支払交付金',kt:'市内では21の活動組織が取り組んでいます。まず自分の地区の組織を農林整備課 管理係（0157-25-1143）に確認してください。',hk:['田 2,300円/10a','北海道の農地維持支払。畑1,000円、草地130円。資源向上支払を上乗せ可'],s:'草刈り、水路の泥上げ、農道の補修など地域の共同活動を支援',who:['group'],cert:'',use:['land'],loc:city,am:'田 3,000円/10a',ar:'都府県の農地維持支払。資源向上支払を上乗せ可',
+el:['農業者等で構成される組織','農振農用地か、都道府県知事が定める農用地'],
+se:['競争ではなく、活動計画に沿った共同活動が条件','資源向上支払は、農地維持支払とあわせて取り組むこと'],ho:['地域で活動組織を作る','市町村へ相談し、計画を提出する','eMAFFでの電子申請にも対応'],wa:'個人では申請できません。単価は北海道と都府県で異なります。',u:M+'nousin/kanri/tamen_siharai.html'},
+{n:'環境保全型農業直接支払交付金',kt:'初めて使う人は、使う年度の5月末までに農政課（0157-25-1142）へ連絡が必要です。申請受付は6月上旬以降の予定です。市は、農業者が組織する協議会への加入を勧めています。',s:'化学肥料・農薬を5割以上減らし、有機農業や堆肥などに取り組む農地に面積払い',who:['group','sole','corp'],cert:'',use:['eco'],loc:city,am:'有機 14,000円/10a',ar:'堆肥3,600円、緑肥5,000円など。雑穀・飼料作物の有機は3,000円',
+el:['農業者の組織する団体、または一定の条件を満たす農業者','主作物を販売目的で生産している','環境負荷低減のチェックシートで自己点検する','技術向上や理解促進など、取組を広げる活動を行う'],
+se:['競争ではなく、取組の要件を満たすかで決まる','有機農業は国際水準の取組が必要（有機JAS認証の取得は求めない）'],
+ho:['農地のある市町村が受け付けているか確認する','地域の団体に加わるか、個別に申請できるか相談する','eMAFFでの電子申請にも対応'],wa:'令和9年度は「新たな環境直接支払交付金」の創設が予定され、みどりの食料システム法の認定農業者が対象です。有機農業は20,000円/10aの案です。',u:M+'seisan/kankyo/kakyou_chokubarai/mainp.html'},
+{n:'雇用就農資金',s:'新しく人を雇い、研修しながら育てる農業経営体を支援',who:['sole','corp'],cert:'',use:['hire'],off:'2026-12-04',ne:'次回は未発表。今年度の第1回は3月4日〜4月7日',am:'1人 年60万円',ar:'最長4年。新法人設立支援タイプは当初2年が年120万円',
+el:['おおむね年間を通じて農業を営む農業法人・農業者など','正社員として期間の定めのない雇用契約を結ぶ（独立前提なら有期も可）','5年以上の農業経験がある役員・従業員など、指導者がいる','雇用保険・労災保険に加入（法人は厚生年金・健康保険も）','原則、地域計画に農業を担う者として位置付けられる（見込みを含む）'],
+se:['雇う人は採用時50歳未満で、過去の農業就業が5年以内','支援開始時点で採用から4か月以上12か月未満','原則、代表者の3親等以内の親族でないこと','過去5年に対象者が2人以上いる場合、定着率が2分の1以上','働きやすい環境づくりの項目に2つ以上取り組む'],
+ho:['都道府県の農業会議などへ相談する','「農業をはじめる.JP」の応募フォームから申請する'],wa:'採用日から逆算が必要です。同じ年度の3人目以降は年最大20万円になります。',u:'https://www.be-farmer.jp/farmer/employment_fund/original/'},
+{n:'農地利用効率化等支援事業（融資主体支援タイプ）',kt:'前回の市の参加申込は6月19日、事業計画書は6月26日が締切でした。メールでの提出と即時対応ができないと申請できません。農協の組合員は所属する農協へ連絡します。',s:'トラクター、コンバイン、乾燥施設、ビニールハウスなどの導入を支援',who:['sole','corp','group'],cert:'',use:['mach'],loc:city,am:'最大300万円',ar:'事業費の3/10以内。経営面積の基準を満たすと最大600万円',
+el:['目標地図に位置付けられた認定農業者、認定就農者、集落営農組織、市町村が認める者など','新規就農者は認定農業者か認定就農者に限る','融資を受けて導入する','整備内容ごとに事業費50万円以上、耐用年数がおおむね5〜20年'],
+se:['経営改善の実績と目標、農地集積の実績などを地区ごとに点数化し、上位の地区から採択','付加価値額の拡大が必須目標。価値向上、収量増、コスト縮減から1つ以上を追加','スマート農業、みどり農業、集約型農業の優先枠あり','600万円の基準：水田作20ha、露地5ha、果樹3ha、施設園芸1ha'],
+ho:['市町村の農政担当へ要望を伝える','見積もりと融資の相談を進める','市町村が国へ要望を提出する'],wa:'国の要望調査は令和8年5月12日から「当面の間」続いています。市町村の締切は国の期限より早くなるため、先に市町村へ確認してください。',u:M+'keiei/sien/260226.html'},
+{n:'ゲタ対策・ナラシ対策（経営所得安定対策）',s:'麦・大豆などの生産コスト差と、米・麦などの収入減少を補う交付金',who:['sole','corp','group'],cert:'ns',use:['crop'],off:'2026-06-30',ne:'令和8年産の申請期間は4月1日〜6月30日',am:'面積払 2万円/10a',ar:'ゲタ対策。別に品質・数量に応じた数量払。ナラシは減収額の9割を補てん',
+el:['認定農業者、認定新規就農者、集落営農（法人化したものを除く）','経営規模の要件はない'],se:['競争ではなく、対象者と対象作物の要件で決まる','ナラシ対策は農業者の積立金が必要（掛け捨てではない）'],
+ho:['申請期限までに認定を受ける','地域農業再生協議会か地方農政局等へ交付申請書を提出する'],wa:'認定の手続きには時間がかかります。申請期間の前に市町村へ相談してください。',u:M+'seisaku_tokatu/antei/keiei_antei.html'},
+{n:'水田活用の直接支払交付金',s:'水田で麦、大豆、飼料作物、米粉用米などを作る農業者を支援',who:['sole','corp','group'],cert:'',use:['crop'],off:'2026-06-30',ne:'令和8年産の申請期間は4月1日〜6月30日',am:'麦・大豆 3.5万円/10a',ar:'WCS用稲8万円、加工用米2万円、飼料用・米粉用米5.5万〜10.5万円',
+el:['水田で対象作物を生産する農業者','対象となる水田の条件は地域農業再生協議会で確認'],se:['競争ではなく、作物と面積などの要件で決まる','地域独自の産地交付金が上乗せされる場合がある'],
+ho:['地域農業再生協議会へ相談する','営農の計画と交付申請書を提出する'],wa:'単価は令和8年度のものです。来年度の内容は最新のパンフレットで確認してください。',u:M+'seisaku_tokatu/antei/keiei_antei.html'},
+{n:'小規模事業者持続化補助金（一般型・通常枠）',s:'農産物の加工や料理提供など、販路を広げる取組を支援',who:['sole','corp'],cert:'',use:['sell'],off:'2026-12-15',ne:'第21回の日程は未発表',am:'最大50万円',ar:'補助率2/3以内。特例を使うと最大250万円',
+el:['常時使用する従業員が、商業・サービス業で5人以下、製造業その他で20人以下','会社または個人事業主','系統出荷の収入だけの個人農業者、農事組合法人は対象外'],
+se:['自社の経営状況の分析が妥当か','方針と目標が市場や顧客のニーズに合っているか','売上・利益の増加につながる、具体的で実現可能な計画か','経費の積算が正確で、必要なものか','総合評価の高い順に採択。政策に沿った加点あり'],
+ho:['GビズIDを取得する','経営計画を作り、商工会・商工会議所で事業支援計画書（様式4）を発行してもらう','電子申請する（郵送は不可）'],wa:'農作物の生産自体にかかる経費は対象外です。様式4の締切は申請締切より前にあります。',u:'https://r6.jizokukahojokin.info/'},
+{n:'スマート農業・農業支援サービス事業加速化総合対策事業',kt:'オホーツク総合振興局の管内だけで行う事業は、道の募集に市を通じて応募します。前回の市町村への提出期限は9月24日でした。',s:'農作業の受託などを行うサービス事業者の立ち上げや機械導入を支援',who:['corp','group'],cert:'',use:['mach'],off:'2026-09-24',ne:'次回は未発表',am:'機械 最大5,000万円',ar:'定額または1/2以内。上限は1,500万・3,000万・5,000万円の区分',
+el:['農業支援サービスの立ち上げや拡大に取り組む事業者','国への直接応募は、原則、複数の都道府県で行う事業','都道府県内で行う事業は都道府県に相談'],se:['ニーズ調査、人材育成、サービスの試行、機械導入などを一体で計画すること','詳しい審査基準は公募要領で確認'],
+ho:['事前に書類等確認機関の確認を受ける','公募要領の様式で申請する'],wa:'自分の農場だけで使う機械の補助ではありません。前回の事前確認の期限は、公募締切の約2週間前でした。',u:M+'seisan/sien/sizai/service/r8tousho.html'},
+{n:'新事業進出・ものづくり商業サービス補助金（旧ものづくり補助金）',cd:'2026-12-28',s:'加工品などの新商品開発や、新しい事業への進出に使う設備を支援',who:['sole','corp','group'],cert:'',use:['sell'],off:'2026-12-25',ne:'第3回の日程は未発表',am:'最大750万円',ar:'従業員1〜5人の革新的新製品・サービス枠。小規模は補助率2/3、下限100万円。新事業進出枠は1〜20人で最大2,500万円、1/2、下限750万円',
+el:['応募時点で常勤の従業員が1人以上いる中小企業者（個人、会社など）。役員だけの法人は対象外','農事組合法人は、収益事業を行い、従業員300人以下であること','新事業進出枠は、創業から1年以上たっていること','3〜5年の計画で、付加価値額を年平均4.0%以上、1人当たり給与を年平均3.5%以上増やすこと','事業場内の最低賃金を、都道府県の最低賃金より30円以上高く保つこと','公募要領に農業を除く記載は見当たらないが、対象と明記もされていないため、事務局に確認'],
+se:['新商品・新サービスの開発や、新しい市場への進出であること。今の作業を効率化するだけの機械導入は対象外','経営戦略と合い、実現できる計画か','公的な補助が必要な理由があるか','必要に応じて口頭審査がある','経営革新計画の承認、賃上げなどで加点'],
+ho:['GビズIDプライムを取得する','一般事業主行動計画を「両立支援のひろば」で公表する','事業計画を作り、電子申請する','採択後に交付申請し、交付決定を受けてから契約・発注する'],wa:'賃上げや最低賃金の条件を達成できないと、補助金の返還を求められることがあります。ビニールハウスなどの簡易建物、車両、事務用パソコンは対象外です。内容は第2回の公募要領のものです。',u:'https://shinjigyou-monodukuri.smrj.go.jp/schedule/'}
+];
+// 必要書類と準備。d:書類 g:1なら公式の書類一覧がなく、条件から見て用意しておきたいもの p:準備
+const CAP='身分を証明する書類（運転免許証、パスポートなどの写し）',LAND='農地と主な機械・施設の一覧、農地の権利や機械の所有・賃借がわかる書類',GREEN='「みどりチェック」チェックシート',BEGIN='経営を始めた時期がわかる書類（農地の取得時期がわかるものなど）',CAR='継ぐ経営に従事した期間が5年以内とわかる書類（就業証明書、卒業証明書など。継承する人のみ）';
+const KD=['青年等就農計画の認定書の写し','研修を終えたことがわかる書類','市内の農地の契約書など、権利がわかる書類','住民票など、住所と年齢がわかる書類'];
+const P={
+'新規参入就農支援事業':{g:1,d:KD,p:['研修中のうちに農政課へ相談し、就農予定時期と年齢の条件を確かめる','市内で農地を確保する見通しを立てる']},
+'経営開始農地・農業施設借上支援事業':{g:1,d:[...KD,'農地、機械・施設の賃貸借契約書','借上料の支払いがわかる書類'],p:['契約する前に、対象になる契約の形と支払時期を農政課に確かめる']},
+'大型免許等取得費助成事業':{g:1,d:['免許証の写し','教習費用の領収書と内訳','青年等就農計画か農業経営改善計画の認定書の写し','就農した時期がわかる書類'],p:['取得前と取得後のどちらで申請するかを農政課に確かめる','領収書は本人名義でもらう']},
+'農業研修生受入推進事業':{g:1,d:['身分と年齢がわかる書類','研修先と研修期間がわかる書類'],p:['受け入れ農家と期間を決める前に農政課へ相談する']},
+'地域産業競争力強化支援補助金（販路拡大事業）':{d:['交付申請書','収入・経費調書','事業計画書','予算書','市税の滞納がないことの証明','個人：住民票','法人：履歴事項全部証明書'],p:['売りたい相手、使う手段、見込む売上を事業計画書で具体的にする','経費ごとに見積もりを取り、予算書の根拠にする','着手の時期と予算の残りを商工業振興課に確かめる']},
+'就農研修者家賃助成事業・研修中の保険料助成':{g:1,d:['研修の期間と内容がわかる書類','住宅の賃貸借契約書','家賃の支払いがわかる書類','傷害保険などの証書と掛金がわかる書類'],p:['認定新規就農者になる見込みについて、就農予定の市町村と話をしておく']},
+'就農研修者大型特殊免許取得支援事業':{g:1,d:['就農計画','研修中であることがわかる書類','教習費用の見積書か領収書'],p:['就農計画に、その免許が必要になる作業を書いておく']},
+'優良肉用牛貸付事業':{g:1,d:['飼養頭数と増頭・改良の計画','導入する牛の血統と育種価がわかる書類','家畜排せつ物の処理方法がわかる資料'],p:['農協と導入の時期、頭数、譲り受けまでの資金計画を相談する']},
+'地域農業構造転換支援事業':{g:1,d:['事業計画書（市町村の様式）','機械・施設の見積書とカタログ','直近の確定申告書と決算書','認定農業者か認定新規就農者の認定書の写し','現在の経営面積がわかる書類'],p:['地域計画に自分が位置付けられているか確かめる','面積、付加価値額、労働生産性のどれを目標にするか決め、現状の数字を計算する','面積の拡大を選ぶなら、引き受ける農地の見込みを農業委員会や農地バンクと詰める','園芸施設共済か農機具共済などに入る準備をする']},
+'デジタル化・AI導入補助金（通常枠）':{d:['個人：運転免許証、運転経歴証明書、発行3か月以内の住民票のいずれか','個人：所得税の納税証明書（その1かその2）','個人：税務署の受付がわかる確定申告書の控え','個人：青色申告決算書か収支内訳書','法人：発行3か月以内の履歴事項全部証明書','法人：法人税の納税証明書（その1かその2）','法人：直近の貸借対照表と損益計算書'],p:['GビズIDプライムを取得する','SECURITY ACTIONの一つ星か二つ星を宣言する','IT導入支援事業者を選び、導入するITツールを決める','事業場内の最低賃金が地域別最低賃金以上か確かめる','加点を狙う：クラウド製品やインボイス対応製品を選ぶ、省力化ナビで解決策のPDFをダウンロードする、賃上げ計画を従業員に表明する','税務署と法務局は12月29日から1月3日まで休みのため、証明書は早めに取る']},
+'就農準備資金':{d:['研修計画','研修実施計画（研修のカリキュラム）','履歴書','離職票の原本（提示できる場合）','農業研修に関する確認書（先進農家などで研修する場合）','確約書（親元に就農する予定の場合）','傷害保険の証書の写し（加入前は内容がわかるもの）','前年の世帯全体の所得がわかる書類（源泉徴収票、所得証明書など）',CAP],p:['研修先が都道府県などに認められているか確かめる','研修が始まるまでに傷害保険へ入る','世帯所得が600万円を超えるなら、資金が必要な理由と裏付けを用意する']},
+'経営開始資金':{d:['青年等就農計画','経営開始資金の申請追加資料','収支計画','履歴書','離職票の原本（提示できる場合）',BEGIN,CAR,LAND,'通帳と帳簿の写し','前年の世帯全員の所得がわかる書類（源泉徴収票、所得証明書など）',CAP,GREEN],p:['農地、機械、通帳、売上を本人の名義にそろえる','経営開始5年目までに生計が成り立つ収支計画を作る','目標地図に載るか、農地バンクから農地を借りる']},
+'経営発展支援事業':{d:['青年等就農計画','経営発展支援事業の申請追加資料','収支計画','履歴書',BEGIN+'（開始済みの場合）',CAR,LAND+'（開始済みの場合）','通帳の写し',CAP,GREEN],p:['導入する機械の見積もりを取り、必要な規模の根拠を示す','本人負担分の融資を金融機関に相談する','機械・施設の共済などに通年で入る準備をする','親の経営を継ぐ場合は、経営をどう発展させるかを数字で書く']},
+'世代交代円滑化タイプ（世代交代・初期投資促進事業）':{d:['就農・経営継承計画','収支計画','履歴書','確約書（まだ就農していない場合）',BEGIN+'（就農前なら開始後に提出）',LAND+'（就農前なら開始後に提出）',CAP,'地域計画の写し',GREEN],p:['点数の高い順に採択（国の配点は最大25点）。次の項目で点を積む','経営規模を基準より大きく伸ばす計画：1〜5点','法人化：済みか年度内で5点、目標年度までで3点','作目を含む1年以上の研修と、販売や労務の研修：1〜3点','農作業の記録を毎日つける：1点。GAP認証も取る：3点','地域サポート計画を作り、普及指導センターの支援を受ける：1〜3点','家族経営協定、農業版BCP：各1点','都道府県が独自に加える点もあるため、窓口で確かめる']},
+'中山間地域等直接支払交付金':{g:1,d:['集落協定書（個人で取り組む場合は個別協定書）','対象農地の一覧と図面','参加者の名簿','共同活動の記録と経理の書類'],p:['集落で5年間続けられる活動と役割分担を話し合う','協定の様式は、農林水産省の参考様式集か市町村の様式を使う']},
+'多面的機能支払交付金':{g:1,d:['活動組織の規約と構成員の名簿','事業計画書と活動計画書','対象農用地の図面','活動の記録、写真、金銭出納簿'],p:['地区に活動組織があれば加入し、なければ農業者で組織づくりを話し合う']},
+'環境保全型農業直接支払交付金':{d:['計画の認定の申請（共通様式第1号）','事業に関する計画（共通様式第2号）','活動計画（共通様式第3号）','有機農業の場合：農場管理シートの届出書と現地確認チェックリスト','実施後：実施状況報告書、営農活動実績報告書','実施後：'+GREEN,'実施後：生産記録（取組ごとの様式）'],p:['農業者の団体に入るか、団体を作る','計画は6月末までに市町村へ出すため、春のうちに取り組む農地と技術を決める','堆肥、緑肥、農薬などの作業を、その日のうちに記録する']},
+'雇用就農資金':{d:['事業申請書（様式第2号）','雇う人の履歴書（写真付き、空白期間なし）',GREEN,'研修指導者の履歴書','耕作証明書などの写し','就業規則の写し（従業員が常時10人以上の場合）','親族を雇う場合：ほかの従業員の雇用契約書と雇用保険の加入がわかる書類','以前から雇用関係がある場合：過去の雇用契約書'],p:['雇用契約書、労働保険、社会保険を整える','習得する技術と時期がわかる研修計画を作る','農業経験5年以上の研修指導者を決める（5年未満なら認定農業者の証明が必要）','働き方改革実行計画に書く取組を決め、休憩所やトイレなどの施設は写真を撮る','過去に雇った人の定着率を確かめる']},
+'農地利用効率化等支援事業（融資主体支援タイプ）':{g:1,d:['事業計画書（市町村の様式）','機械・施設の見積書（複数の業者）とカタログ','直近の確定申告書と決算書','認定農業者などの認定書の写し','融資の相談状況がわかる書類','加点の根拠になる書類（GAP認証、BCP、労働保険など）'],p:['点数の高い順に配分。次の項目で点を積む','付加価値額を伸ばす目標：拡大率で最大5点、増加額で最大5点','経営面積の拡大：農地バンクから借り、4ha以上広げると5点','労働時間の短縮：10%で1点、20%で2点、50%で3点','法人化2点、青色申告1点、農業版BCP 1点、GAP認証1点','労働保険、社会保険、他産業並みの労働時間：各1点','女性が経営する、または部門の責任者：3点','点数にした目標は達成状況を報告するため、実行できる数字にする']},
+'ゲタ対策・ナラシ対策（経営所得安定対策）':{d:['交付申請書（様式第1号）','米を作る人：出荷・販売契約数量等報告書（様式第10-11号）','ナラシの補てん金：交付申請書（様式第10-1号）','ナラシの補てん金：米の生産実績数量の確認書類'],p:['認定農業者、認定新規就農者、集落営農のいずれかになる','確認書類は入手に1か月ほどかかることがあるため、6月30日の期限から逆算して集める','ナラシは積立金を8月末までに納める','ナラシと収入保険は同時に入れないため、どちらにするか先に比べる']},
+'水田活用の直接支払交付金':{g:1,d:['交付申請書（様式第1号）','営農計画書','販売契約書など、出荷先と数量がわかる書類','作業日誌、出荷伝票'],p:['作付け前に地域農業再生協議会へ、対象の水田と作物の単価を確かめる','加工用米や新規需要米は、別に取組計画がいる']},
+'小規模事業者持続化補助金（一般型・通常枠）':{d:['申請書、経営計画、補助事業計画、交付申請書、宣誓・同意書（申請システムに直接入力）','事業支援計画書（様式4。商工会か商工会議所が発行）','個人：直近の確定申告書（第一表、第二表）と青色申告決算書か収支内訳書','法人：直近1期の貸借対照表と損益計算書','加点を使う場合：経営力向上計画の認定書など'],p:['GビズIDを取得する','経営計画に、客層、自社の強み、売上の見通しを数字で書く','様式4は発行に日数がかかり、締切後は発行されないため、早めに商工会か商工会議所へ相談する','マイナンバーは黒塗りにする']},
+'新事業進出・ものづくり商業サービス補助金（旧ものづくり補助金）':{d:['個人：直近3期分の青色申告決算書か収支内訳書','個人：直近の確定申告書（第一表）の控え','法人：直近3期分の貸借対照表と損益計算書など','法人：直近の確定申告書（別表一）と法人事業概況説明書の控え','労働者名簿の写し（申請時点のもの）','金融機関から資金を受ける場合：金融機関による確認書'],p:['GビズIDプライムを取得する（発行に1週間程度）','一般事業主行動計画を作って公表する（掲載に1〜2週間程度）','賃上げの目標を決め、交付申請までに従業員へ表明する','入札か相見積もりを取り、契約は交付決定まで待つ','確定申告書に電子申告の受付番号があるか確かめる。紙で申告した場合は納税証明書などが必要']}
+};
+// 情報を確認した日。制度ごとに変えるときは D の項目に cd:'YYYY-MM-DD' を書く。30日を過ぎると「要再確認」
+const CD='2026-12-26',OLD=30;
+// 併用の可否 [制度, 相手, 区分, 説明] no:不可 part:条件つき ask:公開資料で確認できず
+const nJ='就農準備資金',nK='経営開始資金',nH='経営発展支援事業',nS='世代交代円滑化タイプ（世代交代・初期投資促進事業）',nN='農地利用効率化等支援事業（融資主体支援タイプ）',nT='地域農業構造転換支援事業',nE='雇用就農資金',nD='デジタル化・AI導入補助金（通常枠）',nZ='小規模事業者持続化補助金（一般型・通常枠）',nG='ゲタ対策・ナラシ対策（経営所得安定対策）',nY='就農研修者家賃助成事業・研修中の保険料助成',nB='新規参入就農支援事業',nR='経営開始農地・農業施設借上支援事業',nW='スマート農業・農業支援サービス事業加速化総合対策事業',nM='新事業進出・ものづくり商業サービス補助金（旧ものづくり補助金）';
+const SAME='同じ機械・施設に、国の補助を二重に使うことはできません。別の機械なら窓口に確認します。';
+const X=[
+[nS,nK,'no','世代交代円滑化タイプの要件で、併用できないとされています。'],
+[nS,nH,'no','世代交代円滑化タイプの要件で、併用できないとされています。'],
+[nH,nK,'part','通常枠は併用できますが、国費の上限が500万円から250万円に下がります。特別枠は併用できません。'],
+[nJ,nY,'no','家賃助成は、就農準備資金の受給者を対象から除いています。保険料助成は窓口に確認します。'],
+[nJ,'失業手当・生活保護など','part','生活費のための国の給付を受けているか、申請書で確認されます。申請前に窓口へ伝えます。'],
+[nK,'失業手当・生活保護など','part','生活費のための国の給付を受けているか、申請書で確認されます。申請前に窓口へ伝えます。'],
+[nK,nE,'part','自分が雇用就農資金の対象として雇われていたことがあるか、申請書で確認されます。該当する人は先に市町村へ相談します。'],
+[nH,nE,'part','自分が雇用就農資金の対象として雇われていたことがあるか、申請書で確認されます。該当する人は先に市町村へ相談します。'],
+[nK,nB,'ask','市の補助と国の資金を両方受けられるか、公開資料に記載がありません。農政課に確認します。'],
+[nK,nR,'ask','市の補助と国の資金を両方受けられるか、公開資料に記載がありません。農政課に確認します。'],
+[nN,nT,'part',SAME],[nN,nH,'part',SAME],[nN,nS,'part',SAME],[nN,nW,'part',SAME],
+[nE,'国のほかの雇用・研修の助成','no','同じ人の同じ期間について、人件費や研修への国の助成を受けていると対象になりません。'],
+[nD,nZ,'part','同じ取組の費用を両方に申請することはできません。取組と経費を分けます。'],
+[nM,nD,'part','同じ経費を両方に申請することはできません。取組と経費を分けます。'],[nM,nZ,'part','同じ経費を両方に申請することはできません。取組と経費を分けます。'],[nM,'国のほかの補助金','no','国のほかの補助金と、対象の経費が重なる事業は対象になりません。申請中のものも含め、応募時に申告が必要です。'],
+[nZ,'持続化補助金（創業型）','no','創業型と同時に申請することはできません。'],
+[nG,'収入保険','no','ナラシ対策と収入保険には同時に加入できません。ゲタ対策にはこの制限の記載がありません。']];
+const XL={no:'併用不可',part:'条件つき',ask:'要確認'};
+// 年間予定 [月, 制度, 内容, 日付(あれば), k=北見市だけ / m=目安]
+const CAL=[
+[1,nD,'7次締切 17時','2027-01-07T17:00'],[1,'令和8年熊本地震 産地緊急支援事業（第3回）','応募締切 17時必着','2027-01-08T17:00'],[1,'麦類供給円滑化推進事業','応募締切 17時必着','2027-01-15T17:00'],
+[2,nN,'国の要望調査が始まる（2月25日〜3月25日）'],[2,nT,'国の要望調査の締切（2月3日、2月25日）'],
+[3,nN,'国の要望調査の締切（3月25日）'],[3,nT,'国の要望調査の締切（3月25日）'],[3,nE,'第1回の募集（3月4日〜4月7日）'],[3,'地域産業競争力強化支援補助金（販路拡大事業）','今年度の対象期間が終わる','2027-03-31'],
+[4,nG,'ゲタ・ナラシの申請開始（4月1日〜6月30日）'],[4,nG,'令和8年産ナラシの補てん金申請（4月1日〜30日）','2027-04-30'],[4,'水田活用の直接支払交付金','申請開始（4月1日〜6月30日）'],[4,nN,'国の要望調査（4月3日〜5月8日）'],[4,nT,'国の要望調査（4月3日〜5月8日）'],[4,'地域産業競争力強化支援補助金（販路拡大事業）','募集開始（4月1日〜予算がなくなるまで）'],
+[5,'環境保全型農業直接支払交付金','初めて使う人は、5月末までに北見市の農政課へ連絡','','k'],
+[6,'環境保全型農業直接支払交付金','事業計画を6月末までに市町村へ提出。令和9年度は新制度に替わる予定','','m'],[6,nN,'北見市の参加申込6月19日、事業計画書6月26日','','kp'],[6,nT,'北見市の参加申込6月19日、事業計画書6月26日','','kp'],[6,nG,'交付申請の期限（6月30日）'],[6,'水田活用の直接支払交付金','交付申請の期限（6月30日）'],
+[8,nG,'ナラシの積立金の納付期限（8月31日）'],
+[9,nW,'道内で行う事業の、市町村への提出期限（9月24日）','','hp'],
+[10,nE,'第3回の募集開始（10月22日〜12月4日）'],
+[11,nM,'第2回の公募開始（11月2日）。申請受付は11月30日から'],[11,'環境保全型農業直接支払交付金','北見市で実績報告の受付（下旬以降）','','k'],
+[12,nE,'第3回の締切（12月4日）'],[12,nZ,'第20回の締切（12月15日）'],[12,nM,'第2回の締切（12月25日）']];
+const BY={k:'北見市',h:'北海道農業公社'};
+const $=i=>document.getElementById(i),KEY='nogyo-hojo-v1',CK='nogyo-hojo-docs-v1',SK='nogyo-hojo-saved-v1',TK='nogyo-hojo-note-v1',VK='nogyo-hojo-checked-v1',F=['area','cert','stat','q'];
+const CAT={on:'締切が近い',start:'就農・開始',mach:'機械・施設',hire:'雇用・人材',crop:'作物・収入',land:'農地・地域',eco:'環境・有機',sell:'販売・IT',dis:'災害復旧',all:'すべて'};
+const load=(k,z)=>{try{return JSON.parse(localStorage.getItem(k))||z}catch{return z}},put=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
+$('who').insertAdjacentHTML('beforeend',Object.entries(WHO).map(([v,t])=>`<option value="${v}">${t}</option>`).join(''));
+let use='on',tab=0,mon=0,listY=0,view='';
+let sv=load(SK,[]).filter(n=>D.some(d=>d.n===n)),vk=load(VK,{}),ck=load(CK,{});
+const jp=d=>new Intl.DateTimeFormat('ja-JP',{timeZone:'Asia/Tokyo',year:'numeric',month:'long',day:'numeric',weekday:'short'}).format(d);
+const day=d=>Math.floor((d.getTime()+324e5)/864e5);
+const at=s=>new Date(s+(s.length>10?':00':'T12:00:00')+'+09:00');
+function state(d){
+  if(d.loc)return{k:'loc',b:'受付は窓口に確認',s:d.loc};
+  if(d.end){const e=at(d.end),n=day(e)-day(new Date());
+    if(e>new Date())return{k:'on',b:n?`あと${n}日`:'今日まで',s:`${jp(e)} 17時${d.must?'必着':''}`};
+    return{k:'off',b:'受付終了',s:`${jp(e)}に締切`}}
+  return{k:'off',b:'受付終了',s:(d.off?jp(at(d.off))+'に締切。':'')+d.ne};
+}
+const li=a=>a.map(x=>`<li>${x}</li>`).join('');
+const iso=()=>new Date(Date.now()+324e5).toISOString().slice(0,10);
+const cd=d=>[d.cd||CD,vk[d.n]||''].sort().pop();
+// 自動確認の結果（auto.json。GitHub Pages で毎日更新。無いときは何も表示しない）
+let auto=null;const pg=d=>auto?.pages?.[d.u]||{};
+const chg=d=>{const c=pg(d).changed;return c&&c>cd(d)?c:''};
+const same=d=>{const a=pg(d);return a.ok&&!a.changed?a.ok:''};
+const badge=d=>chg(d)?'<span class="mk">公式に変更あり</span>':old(d)?'<span class="mk">要再確認</span>':'';
+const old=d=>{const c=cd(d);return day(new Date())-day(at([c,same(d)].sort().pop()))>OLD||!!(d.end&&at(d.end)<new Date()&&c<=d.end.slice(0,10))};
+const seen=d=>`${jp(at(cd(d)))}${vk[d.n]&&cd(d)===vk[d.n]?'（あなたが確認）':''}`;
+const inArea=d=>{const g=$('area').value;return d.ar0==='x'?!g:d.ar0==='k'?g==='k':d.ar0==='h'?!!g:true};
+const inWho=d=>!$('who').value||d.who.includes($('who').value);
+const amt=d=>$('area').value&&d.hk?d.hk:[d.am,d.ar];
+const link=n=>'#plan-'+D.findIndex(d=>d.n===n);
+// 併用
+const pairs=n=>X.filter(x=>x[0]===n||x[1]===n).map(x=>[x[0]===n?x[1]:x[0],x[2],x[3]]).sort((a,b)=>'npa'.indexOf(a[1][0])-'npa'.indexOf(b[1][0]));
+const clash=()=>X.filter(x=>sv.includes(x[0])&&sv.includes(x[1]));
+// 一覧
+function draw(){
+  const c=$('cert').value,s=$('stat').value,q=$('q').value.trim().toLowerCase().split(/\s+/).filter(Boolean),o={on:0,loc:1,off:2},l=d=>d.ar0==='k'?0:d.ar0==='h'?1:2;
+  const all=D.map(d=>({d,t:state(d)})).filter(({d,t})=>inArea(d)&&inWho(d)&&(!c||!d.cert||d.cert.includes(c))&&(!s||t.k===s))
+    .sort((a,b)=>o[a.t.k]-o[b.t.k]||(a.d.end||'').localeCompare(b.d.end||'')||l(a.d)-l(b.d));
+  const hit=k=>all.filter(({d,t})=>k==='all'||(k==='on'?t.k==='on':d.use.includes(k)));
+  const r=q.length?all.filter(({d})=>{const x=JSON.stringify([BY[d.ar0]||'国',d.n,d.s,d.am,d.ar,d.el,d.se,d.ho,d.wa,P[d.n]||'',d.use.map(k=>USE[k])]).toLowerCase();return q.every(w=>x.includes(w))}):hit(use);
+  $('cats').innerHTML=Object.entries(CAT).map(([k,t])=>{const n=hit(k).length;return n||k===use||k==='on'?`<button type="button" data-k="${k}" aria-pressed="${!q.length&&k===use}">${t}<span>${n}</span></button>`:''}).join('');
+  $('lt').textContent=q.length?'検索結果':CAT[use];$('count').textContent=r.length+'件';
+  const m=[c,s].filter(Boolean).length;$('mc').textContent=m?`（${m}件指定中）`:'';
+  $('out').innerHTML=r.map(({d,t})=>`<a class="it" href="${link(d.n)}"><div><h3>${d.n}${sv.includes(d.n)?'<span class="mk">保存済み</span>':''}${badge(d)}</h3><small class="d">${d.s}</small></div><span class="a">${amt(d)[0]}</span><span class="t ${t.k}">${t.b}</span></a>`).join('')
+    ||`<p class="none">${!q.length&&use==='on'?'締切日が決まっている募集は、この条件にはありません。使いみちの分類から探してください。':'この条件に合う制度は掲載していません。条件を減らすか、市町村の農政担当に尋ねてみてください。'}</p>`;
+  if(!q.length&&use==='on'&&r.length)$('out').insertAdjacentHTML('beforeend','<p class="none">締切日が決まっている募集だけを表示しています。ほかの制度は分類から選んでください。</p>');
+  $('kt').hidden=$('area').value!=='k';
+}
+// 詳細
+const cnt=n=>`${P[n].d.filter(x=>ck[n+'|'+x]).length}/${P[n].d.length} 用意済み`;
+const TABS=['条件','応募方法','書類・準備','併用'];
+function pane(d,t){
+  const x=P[d.n],n=d.n;
+  if(tab===0)return `<div><h4>対象になる条件</h4><ul>${li(d.el)}</ul></div><div><h4>採択・交付のポイント</h4><ul>${li(d.se)}</ul></div><p class="full warn">${d.wa}</p>`;
+  if(tab===1)return `<div><h4>応募方法</h4><ol>${li(d.ho)}</ol></div><div><h4>期限</h4><p>${t.s}${t.k==='loc'?'。早めに窓口へ相談してください。':''}</p>${d.end&&t.k==='off'?'<p>次回は公式ページで確認してください。</p>':''}</div>${$('area').value==='k'&&d.kt?`<div class="full"><h4>北見市での手続き</h4><p>${d.kt}</p></div>`:''}`;
+  if(tab===2)return x?`<div class="full"><h4>${x.g?'用意しておきたい書類':'必要書類'}<span class="cnt">${cnt(n)}</span></h4>${x.g?'<p class="nt">公開資料で提出書類の一覧を確認できていません。条件から見て求められそうなものです。正式な一覧は窓口で受け取ってください。</p>':''}<div class="docs">${x.d.map(t=>`<label><input type="checkbox" data-t="${t}"${ck[n+'|'+t]?' checked':''}><span>${t}</span></label>`).join('')}</div></div><div class="full"><h4>採択に向けた準備</h4><ul>${li(x.p)}</ul></div>`
+    :'<div class="full"><p>書類の一覧を確認できていません。公式ページの公募要領と様式を確認してください。</p></div>';
+  const a=pairs(n);return `<div class="full">${a.length?`<ul class="x">${a.map(([m,l,t])=>`<li><b class="tag ${l}">${XL[l]}</b><b>${m}</b><br>${t}</li>`).join('')}</ul>`:'<p>公開資料では、併用の制限を確認できていません。ほかの補助を受ける予定があれば窓口に伝えてください。</p>'}</div>`;
+}
+let cur=null;
+function plan(){
+  const d=cur,t=state(d),[a,b]=amt(d),on=sv.includes(d.n);
+  $('v-plan').innerHTML=`<a class="crumb" href="#find">← 一覧へ戻る</a><div class="dh"><div><h2 tabindex="-1">${d.n}</h2><p>${d.s}</p></div><button type="button" class="sv" data-s aria-pressed="${on}">${on?'保存済み':'保存'}</button></div>
+${chg(d)?`<div class="chg" style="margin-top:16px"><b>公式ページの内容が変わっています（${jp(at(chg(d)))}に検出）</b><p>このサイトの説明が古くなっている可能性があります。</p>${pg(d).add?.length?`<ul>${pg(d).add.map(x=>`<li>${esc(String(x))}</li>`).join('')}</ul>`:''}</div>`:''}<div class="facts"><div><small>受付</small><b class="${t.k==='on'?'hotx':''}">${t.b}</b><small>${t.s}</small></div><div><small>金額</small><b>${a}</b><small>${b}</small></div><div><small>対象</small><b>${d.who.map(k=>WHO[k]).join('、')}</b><small>${BY[d.ar0]||'国'}の制度</small></div></div>
+<div class="tabs" role="group" aria-label="詳細の項目">${TABS.map((x,i)=>`<button type="button" data-i="${i}" aria-pressed="${i===tab}">${x}</button>`).join('')}</div><div class="pane">${pane(d,t)}</div>
+<div class="chk"><a href="${d.u}">公式ページで確認する</a><span>確認日：${seen(d)}${same(d)?`　自動確認：${jp(at(same(d)))}、公式ページに変更なし`:''}${badge(d)}</span><button type="button" data-v>今日、公式ページで確認した</button></div>`;
+}
+// 年間予定
+const TAG={f:'確定',p:'前回',m:'目安',k:'目安'};
+function cal(){
+  const g=$('area').value,now=new Date(),[y0,m0]=iso().split('-').map(Number),ok=n=>{const d=D.find(x=>x.n===n);return d&&inArea(d)&&inWho(d)};
+  const L=Array.from({length:13},(_,i)=>{const m=(m0-1+i)%12+1,y=y0+Math.floor((m0-1+i)/12);
+    return{m,y,e:CAL.filter(([a,n,,,f=''])=>a===m&&ok(n)&&!(f[0]==='k'&&g!=='k')&&!(f[0]==='h'&&!g)).map(([,n,t,d,f=''])=>({n,t,d,k:d?'f':f.includes('p')||!f?'p':f[0]})).filter(x=>x.d?x.d.slice(0,4)==y&&at(x.d.length>10?x.d:x.d+'T23:59')>=now:i)}});
+  if(L[0].e.length)L.pop();else L.shift();
+  $('months').innerHTML=L.map((x,i)=>`<button type="button" data-m="${i}" aria-pressed="${i===mon}">${i===0||x.m===1?`<small>${x.y}年</small>`:''}${x.m}月<small>${x.e.length?x.e.length+'件':'なし'}</small></button>`).join('');
+  const x=L[mon];$('em').textContent=`${x.y}年${x.m}月`;
+  $('ev').innerHTML=x.e.map(x=>`<li><b class="tag ${x.k}">${TAG[x.k]}</b><span><a href="${link(x.n)}">${x.n}</a>${sv.includes(x.n)?'<span class="mk">保存済み</span>':''}<br>${x.d&&x.d.length>10?jp(at(x.d))+' ':''}${x.t}</span></li>`).join('')||'<li>掲載中の制度で、時期のわかる予定はありません。</li>';
+}
+// 保存と相談メモ
+const esc=t=>t.replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`);
+const ask=d=>[d.loc?'今年度の予算は残っているか。受付はいつからいつまでか':'次の募集はいつか。今の締切に間に合うか',P[d.n]&&!P[d.n].g?'書類の様式は最新か。追加で必要な書類はあるか':'提出書類の正式な一覧と様式をもらえるか',...(d.use.includes('mach')?['見積もりは何社分必要か。いつから契約・発注してよいか']:[]),'ほかに受けている、または申請予定の補助と併用できるか','自分の経営で対象になるか。採択で重視される点は何か'];
+function memo(){
+  const L=sv.map(n=>D.find(d=>d.n===n)),c=clash(),g=$('area').value;
+  $('mt').hidden=$('note').hidden=$('nl').hidden=!L.length;$('sc').textContent=L.length?` ${L.length}`:'';
+  $('sheet').innerHTML=(L.length?'':'<p class="none">まだ保存していません。制度の詳細で「保存」を押すと、条件と書類と質問がここにまとまり、農政課や農協へ持って行けます。</p>')+(c.length?`<div class="clash"><h3>保存した制度の組み合わせに注意があります</h3><ul class="x">${c.map(([a,b,l,t])=>`<li><b class="tag ${l}">${XL[l]}</b><b>${a}</b> と <b>${b}</b><br>${t}</li>`).join('')}</ul></div>`:'')+(L.length?'<div id="list">':'')+L.map(d=>{const t=state(d),p=P[d.n],[a,b]=amt(d);return `<details class="one"><summary><h3>${d.n}</h3></summary><div><p><b>${BY[d.ar0]||'国'}の制度　${a}</b>（${b}）</p><p>受付：${t.b}（${t.s}）${old(d)?' <b>要再確認</b>':''}</p>${g==='k'&&d.kt?`<p>北見市での手続き：${d.kt}</p>`:''}<h4>条件</h4><ul>${li(d.el)}</ul><h4>${p&&p.g?'用意しておきたい書類（正式な一覧は窓口で確認）':'必要書類'}</h4>${p?`<ul class="bx">${p.d.map(x=>`<li>${ck[d.n+'|'+x]?'☑':'☐'} ${x}</li>`).join('')}</ul>`:'<p>公募要領で確認</p>'}<h4>窓口で聞くこと</h4><ul class="bx">${ask(d).map(x=>`<li>☐ ${x}</li>`).join('')}</ul><p>注意：${d.wa}</p><p class="src">確認日 ${seen(d)}　<a href="${d.u}">${d.u}</a></p><button type="button" data-s="${d.n}">保存から外す</button></div></details>`}).join('')+(L.length?'</div>':'');
+}
+const title='農業補助金 相談メモ';
+function file(){
+  const b=$('sheet').cloneNode(true);b.querySelectorAll('button').forEach(x=>x.remove());b.querySelectorAll('details').forEach(x=>x.setAttribute('open',''));const n=$('note').value.trim();
+  return `<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${title}</title><style>body{font:14px/1.6 "Yu Gothic","Hiragino Sans",sans-serif;color:#111;background:#fff;max-width:760px;margin:24px auto;padding:0 16px}h1{font-size:22px;margin:0}h3{font-size:17px;margin:0 0 4px}h4{margin:10px 0 2px;font-size:14px}p{margin:2px 0}ul{margin:0;padding-left:1.3em}summary{list-style:none}.x,.bx{list-style:none;padding:0}.one,.clash{border-top:2px solid #111;padding:12px 0;margin-top:14px}.one li{break-inside:avoid}h3,h4{break-after:avoid}.tag{border:1px solid #111;padding:0 5px;margin-right:6px;font-size:12px}.src{font-size:12px;overflow-wrap:anywhere}.n{white-space:pre-wrap;border:1px solid #111;padding:8px;min-height:80px}button{font:inherit;padding:10px 18px;margin:12px 0}@media print{button{display:none}body{margin:0;max-width:none}}</style></head><body><h1>${title}</h1><p>作成日 ${jp(new Date())}</p><button onclick="print()">印刷する</button>${b.innerHTML}<h3 style="margin-top:18px">自分のメモ</h3><div class="n">${esc(n)}</div></body></html>`;
+}
+function plain(){
+  const o=[title,'作成日 '+jp(new Date()),''];clash().forEach(([a,b,l,t])=>o.push(`【${XL[l]}】${a} と ${b}：${t}`));
+  sv.forEach(n=>{const d=D.find(x=>x.n===n),t=state(d),p=P[n],[a,b]=amt(d);o.push('',`■ ${n}`,`金額：${a}（${b}）`,`受付：${t.b}（${t.s}）`,'条件：',...d.el.map(x=>'・'+x),'書類：',...(p?p.d.map(x=>(ck[n+'|'+x]?'☑ ':'☐ ')+x):['公募要領で確認']),'窓口で聞くこと：',...ask(d).map(x=>'☐ '+x),'注意：'+d.wa,`確認日 ${seen(d)}`,d.u)});
+  if($('note').value.trim())o.push('','自分のメモ：',$('note').value.trim());return o.join('\n');
+}
+function toggle(n){sv=sv.includes(n)?sv.filter(x=>x!==n):[...sv,n];put(SK,sv);draw();memo();cal()}
+// 画面の切り替え
+function show(){
+  const h=location.hash.slice(1),m=h.match(/^plan-(\d+)$/),v=m&&D[m[1]]?'plan':[...(auto?['news']:[]),'memo','year','prep'].includes(h)?h:'find',first=!view;
+  if(view==='find'&&v!=='find')listY=scrollY;
+  if(v==='plan'){const d=D[m[1]];if(d!==cur)tab=0;cur=d;plan()}
+  for(const x of ['find','plan','memo','year','news','prep'])$('v-'+x).hidden=x!==v;
+  document.querySelectorAll('.top a').forEach(a=>{const on=a.hash==='#'+(v==='plan'?'find':v);on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});
+  view=v;scrollTo(0,v==='find'?listY:0);if(!first&&v!=='find')$('v-'+v).querySelector('h2').focus({preventScroll:true});
+}
+function save(){draw();memo();mon=0;cal();put(KEY,{who:$('who').value,use,...Object.fromEntries(F.map(i=>[i,$(i).value]))})}
+{const v=load(KEY,null);if(v){if(typeof v.who==='string')$('who').value=v.who;if(CAT[v.use])use=v.use;F.forEach(i=>{if(typeof v[i]==='string')$(i).value=v[i]})}}
+[...F,'who'].forEach(i=>$(i).addEventListener('input',save));
+$('cats').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;use=b.dataset.k;$('q').value='';save();$('cats').querySelector(`[data-k=${use}]`).focus({preventScroll:true})});
+$('reset').addEventListener('click',()=>{['who','cert','stat','q'].forEach(i=>$(i).value='');save()});
+$('v-plan').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset;
+  if('i' in k){tab=+k.i;plan();$('v-plan').querySelector(`[data-i="${tab}"]`).focus({preventScroll:true})}
+  else if('s' in k){toggle(cur.n);plan();$('v-plan').querySelector('.sv').focus({preventScroll:true})}
+  else if('v' in k){vk[cur.n]=iso();put(VK,vk);plan();draw();memo();$('v-plan').querySelector('[data-v]').textContent='確認日を記録しました'}});
+$('v-plan').addEventListener('change',e=>{const t=e.target.dataset.t;if(!t)return;const n=cur.n;if(e.target.checked)ck[n+'|'+t]=1;else delete ck[n+'|'+t];put(CK,ck);$('v-plan').querySelector('.cnt').textContent=cnt(n);memo()});
+$('months').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;mon=+b.dataset.m;cal();$('months').children[mon].focus({preventScroll:true})});
+$('sheet').addEventListener('click',e=>{const b=e.target.closest('button');if(b){toggle(b.dataset.s);$('v-memo').querySelector('h2').focus()}});
+$('note').value=load(TK,'');$('note').addEventListener('input',()=>put(TK,$('note').value));
+const say=t=>{$('msg').textContent=t};
+$('cp').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(plain());say('コピーしました。メールや文書に貼り付けられます。')}catch{say('コピーできませんでした。制度を開き、内容を選択してコピーしてください。')}});
+(async()=>{let dl=null;try{dl=await window.claude?.use?.('downloads')}catch{}if(!dl)return;$('dl').hidden=false;
+  $('dl').addEventListener('click',async()=>{try{await dl.save({filename:'農業補助金_相談メモ.html',data:file()});say('保存したファイルを開き、「印刷する」を押してください。PDFとして保存もできます。')}catch(e){say(e?.code==='declined'?'保存を取り消しました。':'この画面ではファイルを保存できません。「文章をコピー」を使ってください。')}})})();
+function news(){
+  const L=(Array.isArray(auto.news)?auto.news:[]).filter(x=>/^https:\/\//.test(x.u)&&x.end>=iso());
+  $('nn').hidden=false;$('nd').textContent=auto.newsOk?`${jp(at(auto.newsOk))}に取得　${L.length}件`:'';
+  $('nl2').innerHTML=L.map(x=>`<li><a href="${esc(x.u)}">${esc(x.t)}</a>${day(new Date())-day(at(x.d))<=14?'<span class="mk">新着</span>':''}<small><b class="hotx">締切 ${jp(at(x.end))}</b>　公告 ${jp(at(x.d))}</small></li>`).join('')||'<li>募集中の公募はありません。</li>';
+}
+(async()=>{try{const r=await fetch('auto.json',{cache:'no-store'});if(!r.ok)return;const j=await r.json();if(!j?.pages)return;auto=j;
+  $('au').textContent=`　公式ページの自動確認：${jp(at(j.updated))}`;news();draw();memo();if(view==='plan')plan();show()}catch{}})();
+addEventListener('hashchange',show);
+draw();memo();cal();show();
+}
+</script></body></html>
